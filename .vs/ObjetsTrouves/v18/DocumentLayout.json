@@ -1,0 +1,144 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\abdou\\OneDrive\\Desktop\\ObjetsTrouves_Sprint1_Figma_VisualStudio2026\\ObjetsTrouves_Sprint1_Figma\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{4A3E52B5-02D1-4BD0-9B39-E4DC01397D51}|ObjetsTrouves\\ObjetsTrouves.csproj|C:\\Users\\abdou\\OneDrive\\Desktop\\ObjetsTrouves_Sprint1_Figma_VisualStudio2026\\ObjetsTrouves_Sprint1_Figma\\objetstrouves\\forms\\dashboardform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{4A3E52B5-02D1-4BD0-9B39-E4DC01397D51}|ObjetsTrouves\\ObjetsTrouves.csproj|solutionrelative:objetstrouves\\forms\\dashboardform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4A3E52B5-02D1-4BD0-9B39-E4DC01397D51}|ObjetsTrouves\\ObjetsTrouves.csproj|c:\\users\\abdou\\onedrive\\desktop\\objetstrouves_sprint1_figma_visualstudio2026\\objetstrouves_sprint1_figma\\objetstrouves\\forms\\loginform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{4A3E52B5-02D1-4BD0-9B39-E4DC01397D51}|ObjetsTrouves\\ObjetsTrouves.csproj|solutionrelative:objetstrouves\\forms\\loginform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4A3E52B5-02D1-4BD0-9B39-E4DC01397D51}|ObjetsTrouves\\ObjetsTrouves.csproj|c:\\users\\abdou\\onedrive\\desktop\\objetstrouves_sprint1_figma_visualstudio2026\\objetstrouves_sprint1_figma\\objetstrouves\\forms\\loginform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4A3E52B5-02D1-4BD0-9B39-E4DC01397D51}|ObjetsTrouves\\ObjetsTrouves.csproj|solutionrelative:objetstrouves\\forms\\loginform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4A3E52B5-02D1-4BD0-9B39-E4DC01397D51}|ObjetsTrouves\\ObjetsTrouves.csproj|C:\\Users\\abdou\\OneDrive\\Desktop\\ObjetsTrouves_Sprint1_Figma_VisualStudio2026\\ObjetsTrouves_Sprint1_Figma\\objetstrouves\\forms\\settingsform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{4A3E52B5-02D1-4BD0-9B39-E4DC01397D51}|ObjetsTrouves\\ObjetsTrouves.csproj|solutionrelative:objetstrouves\\forms\\settingsform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4A3E52B5-02D1-4BD0-9B39-E4DC01397D51}|ObjetsTrouves\\ObjetsTrouves.csproj|C:\\Users\\abdou\\OneDrive\\Desktop\\ObjetsTrouves_Sprint1_Figma_VisualStudio2026\\ObjetsTrouves_Sprint1_Figma\\objetstrouves\\forms\\detailsform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{4A3E52B5-02D1-4BD0-9B39-E4DC01397D51}|ObjetsTrouves\\ObjetsTrouves.csproj|solutionrelative:objetstrouves\\forms\\detailsform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4A3E52B5-02D1-4BD0-9B39-E4DC01397D51}|ObjetsTrouves\\ObjetsTrouves.csproj|C:\\Users\\abdou\\OneDrive\\Desktop\\ObjetsTrouves_Sprint1_Figma_VisualStudio2026\\ObjetsTrouves_Sprint1_Figma\\objetstrouves\\forms\\declarationform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{4A3E52B5-02D1-4BD0-9B39-E4DC01397D51}|ObjetsTrouves\\ObjetsTrouves.csproj|solutionrelative:objetstrouves\\forms\\declarationform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4A3E52B5-02D1-4BD0-9B39-E4DC01397D51}|ObjetsTrouves\\ObjetsTrouves.csproj|C:\\Users\\abdou\\OneDrive\\Desktop\\ObjetsTrouves_Sprint1_Figma_VisualStudio2026\\ObjetsTrouves_Sprint1_Figma\\objetstrouves\\forms\\choiceform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{4A3E52B5-02D1-4BD0-9B39-E4DC01397D51}|ObjetsTrouves\\ObjetsTrouves.csproj|solutionrelative:objetstrouves\\forms\\choiceform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4A3E52B5-02D1-4BD0-9B39-E4DC01397D51}|ObjetsTrouves\\ObjetsTrouves.csproj|C:\\Users\\abdou\\OneDrive\\Desktop\\ObjetsTrouves_Sprint1_Figma_VisualStudio2026\\ObjetsTrouves_Sprint1_Figma\\objetstrouves\\forms\\cameraform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{4A3E52B5-02D1-4BD0-9B39-E4DC01397D51}|ObjetsTrouves\\ObjetsTrouves.csproj|solutionrelative:objetstrouves\\forms\\cameraform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 5,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "LoginForm.cs",
+              "DocumentMoniker": "C:\\Users\\abdou\\OneDrive\\Desktop\\ObjetsTrouves_Sprint1_Figma_VisualStudio2026\\ObjetsTrouves_Sprint1_Figma\\ObjetsTrouves\\Forms\\LoginForm.cs",
+              "RelativeDocumentMoniker": "ObjetsTrouves\\Forms\\LoginForm.cs",
+              "ToolTip": "C:\\Users\\abdou\\OneDrive\\Desktop\\ObjetsTrouves_Sprint1_Figma_VisualStudio2026\\ObjetsTrouves_Sprint1_Figma\\ObjetsTrouves\\Forms\\LoginForm.cs",
+              "RelativeToolTip": "ObjetsTrouves\\Forms\\LoginForm.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAEAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-01T09:14:32.017Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "SettingsForm.cs [Conception]",
+              "DocumentMoniker": "C:\\Users\\abdou\\OneDrive\\Desktop\\ObjetsTrouves_Sprint1_Figma_VisualStudio2026\\ObjetsTrouves_Sprint1_Figma\\ObjetsTrouves\\Forms\\SettingsForm.cs",
+              "RelativeDocumentMoniker": "ObjetsTrouves\\Forms\\SettingsForm.cs",
+              "ToolTip": "C:\\Users\\SETUP\\Downloads\\ObjetsTrouves_Sprint1_Figma_VisualStudio2026\\ObjetsTrouves_Sprint1_Figma\\ObjetsTrouves\\Forms\\SettingsForm.cs [Conception]",
+              "RelativeToolTip": "..\\..\\..\\..\\..\\SETUP\\Downloads\\ObjetsTrouves_Sprint1_Figma_VisualStudio2026\\ObjetsTrouves_Sprint1_Figma\\ObjetsTrouves\\Forms\\SettingsForm.cs [Conception]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-01T09:14:09.129Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "LoginForm.cs [Conception]",
+              "DocumentMoniker": "C:\\Users\\abdou\\OneDrive\\Desktop\\ObjetsTrouves_Sprint1_Figma_VisualStudio2026\\ObjetsTrouves_Sprint1_Figma\\ObjetsTrouves\\Forms\\LoginForm.cs",
+              "RelativeDocumentMoniker": "ObjetsTrouves\\Forms\\LoginForm.cs",
+              "ToolTip": "C:\\Users\\abdou\\OneDrive\\Desktop\\ObjetsTrouves_Sprint1_Figma_VisualStudio2026\\ObjetsTrouves_Sprint1_Figma\\ObjetsTrouves\\Forms\\LoginForm.cs [Conception]",
+              "RelativeToolTip": "ObjetsTrouves\\Forms\\LoginForm.cs [Conception]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-01T09:14:04.609Z",
+              "EditorCaption": " [Conception]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "DetailsForm.cs [Conception]",
+              "DocumentMoniker": "C:\\Users\\abdou\\OneDrive\\Desktop\\ObjetsTrouves_Sprint1_Figma_VisualStudio2026\\ObjetsTrouves_Sprint1_Figma\\ObjetsTrouves\\Forms\\DetailsForm.cs",
+              "RelativeDocumentMoniker": "ObjetsTrouves\\Forms\\DetailsForm.cs",
+              "ToolTip": "C:\\Users\\SETUP\\Downloads\\ObjetsTrouves_Sprint1_Figma_VisualStudio2026\\ObjetsTrouves_Sprint1_Figma\\ObjetsTrouves\\Forms\\DetailsForm.cs [Conception]",
+              "RelativeToolTip": "..\\..\\..\\..\\..\\SETUP\\Downloads\\ObjetsTrouves_Sprint1_Figma_VisualStudio2026\\ObjetsTrouves_Sprint1_Figma\\ObjetsTrouves\\Forms\\DetailsForm.cs [Conception]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-01T09:14:01.771Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "DeclarationForm.cs [Conception]",
+              "DocumentMoniker": "C:\\Users\\abdou\\OneDrive\\Desktop\\ObjetsTrouves_Sprint1_Figma_VisualStudio2026\\ObjetsTrouves_Sprint1_Figma\\ObjetsTrouves\\Forms\\DeclarationForm.cs",
+              "RelativeDocumentMoniker": "ObjetsTrouves\\Forms\\DeclarationForm.cs",
+              "ToolTip": "C:\\Users\\SETUP\\Downloads\\ObjetsTrouves_Sprint1_Figma_VisualStudio2026\\ObjetsTrouves_Sprint1_Figma\\ObjetsTrouves\\Forms\\DeclarationForm.cs [Conception]",
+              "RelativeToolTip": "..\\..\\..\\..\\..\\SETUP\\Downloads\\ObjetsTrouves_Sprint1_Figma_VisualStudio2026\\ObjetsTrouves_Sprint1_Figma\\ObjetsTrouves\\Forms\\DeclarationForm.cs [Conception]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-01T09:13:57.963Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "DashboardForm.cs [Conception]",
+              "DocumentMoniker": "C:\\Users\\abdou\\OneDrive\\Desktop\\ObjetsTrouves_Sprint1_Figma_VisualStudio2026\\ObjetsTrouves_Sprint1_Figma\\ObjetsTrouves\\Forms\\DashboardForm.cs",
+              "RelativeDocumentMoniker": "ObjetsTrouves\\Forms\\DashboardForm.cs",
+              "ToolTip": "C:\\Users\\abdou\\OneDrive\\Desktop\\ObjetsTrouves_Sprint1_Figma_VisualStudio2026\\ObjetsTrouves_Sprint1_Figma\\ObjetsTrouves\\Forms\\DashboardForm.cs [Conception]",
+              "RelativeToolTip": "ObjetsTrouves\\Forms\\DashboardForm.cs [Conception]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-01T09:13:53.972Z",
+              "EditorCaption": " [Conception]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "ChoiceForm.cs [Conception]",
+              "DocumentMoniker": "C:\\Users\\abdou\\OneDrive\\Desktop\\ObjetsTrouves_Sprint1_Figma_VisualStudio2026\\ObjetsTrouves_Sprint1_Figma\\ObjetsTrouves\\Forms\\ChoiceForm.cs",
+              "RelativeDocumentMoniker": "ObjetsTrouves\\Forms\\ChoiceForm.cs",
+              "ToolTip": "C:\\Users\\SETUP\\Downloads\\ObjetsTrouves_Sprint1_Figma_VisualStudio2026\\ObjetsTrouves_Sprint1_Figma\\ObjetsTrouves\\Forms\\ChoiceForm.cs [Conception]",
+              "RelativeToolTip": "..\\..\\..\\..\\..\\SETUP\\Downloads\\ObjetsTrouves_Sprint1_Figma_VisualStudio2026\\ObjetsTrouves_Sprint1_Figma\\ObjetsTrouves\\Forms\\ChoiceForm.cs [Conception]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-01T09:13:52.028Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "CameraForm.cs [Conception]",
+              "DocumentMoniker": "C:\\Users\\abdou\\OneDrive\\Desktop\\ObjetsTrouves_Sprint1_Figma_VisualStudio2026\\ObjetsTrouves_Sprint1_Figma\\ObjetsTrouves\\Forms\\CameraForm.cs",
+              "RelativeDocumentMoniker": "ObjetsTrouves\\Forms\\CameraForm.cs",
+              "ToolTip": "C:\\Users\\SETUP\\Downloads\\ObjetsTrouves_Sprint1_Figma_VisualStudio2026\\ObjetsTrouves_Sprint1_Figma\\ObjetsTrouves\\Forms\\CameraForm.cs [Conception]",
+              "RelativeToolTip": "..\\..\\..\\..\\..\\SETUP\\Downloads\\ObjetsTrouves_Sprint1_Figma_VisualStudio2026\\ObjetsTrouves_Sprint1_Figma\\ObjetsTrouves\\Forms\\CameraForm.cs [Conception]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-01T09:13:38.828Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
